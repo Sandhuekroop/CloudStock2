@@ -83,7 +83,7 @@ const [searchTerm, setSearchTerm] = useState("");
           <hr className="w-0 h-7 border border-solid border-l border-gray-300 mx-3" />
           <div className="flex items-center gap-3 cursor-pointer">
             <Image
-              src="https://s3-inventorymanagement.s3.us-east-2.amazonaws.com/profile.jpg"
+              src="https://s3cloudstock2.s3.ap-south-1.amazonaws.com/profile1.png"
               alt="Profile"
               width={50}
               height={50}
